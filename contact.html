@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Green Hill Nursery and Primary School - Namwiwa, Kaliro. Phone: 0775754164 / 0758754164. P.O. Box 37, Kaliro.">
+  <title>Contact Us | Green Hill Nursery and Primary School</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="site-nav"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you — get in touch today</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="fade-in">
+          <span class="section-badge">Reach Us</span>
+          <h2 style="margin:0.5rem 0 1.5rem;">Get in Touch</h2>
+
+          <div class="contact-info-card">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <p style="color:var(--gray-600);font-size:0.9rem;">Namwiwa, Kaliro, Uganda</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-icon">📮</div>
+            <div>
+              <strong>P.O. Box</strong>
+              <p style="color:var(--gray-600);font-size:0.9rem;">P.O. Box 37, Kaliro</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone Numbers</strong>
+              <p style="color:var(--gray-600);font-size:0.9rem;">
+                <a href="tel:+256775754164" style="color:var(--green-primary);">0775754164</a> /
+                <a href="tel:+2567758754164" style="color:var(--green-primary);">0758754164</a>
+              </p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p style="color:var(--gray-600);font-size:0.9rem;">
+                <a href="mailto:info@greenhillschool.ac.ug" style="color:var(--green-primary);">info@greenhillschool.ac.ug</a>
+              </p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Office Hours</strong>
+              <p style="color:var(--gray-600);font-size:0.9rem;">Monday – Friday: 7:00 AM – 5:00 PM<br>Saturday: 8:00 AM – 12:00 PM</p>
+            </div>
+          </div>
+
+          <h3 style="margin:1.5rem 0 0.75rem;font-size:1rem;">Follow Us</h3>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" style="background:var(--green-pale);color:var(--green-primary);">📘</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter" style="background:var(--green-pale);color:var(--green-primary);">🐦</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" style="background:var(--green-pale);color:var(--green-primary);">📷</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube" style="background:var(--green-pale);color:var(--green-primary);">▶️</a>
+            <a href="https://wa.me/256707469944" target="_blank" rel="noopener" aria-label="WhatsApp" style="background:var(--green-pale);color:var(--green-primary);">💬</a>
+          </div>
+        </div>
+
+        <div class="fade-in">
+          <div class="card">
+            <h3 style="margin-bottom:1.25rem;">Send Us a Message</h3>
+            <div id="formAlert" style="display:none;"></div>
+            <form id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name *</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="07XXXXXXXX">
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Select a subject</option>
+                  <option value="Admission Inquiry">Admission Inquiry</option>
+                  <option value="General Information">General Information</option>
+                  <option value="Fees & Payment">Fees & Payment</option>
+                  <option value="Feedback">Feedback</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required placeholder="How can we help you?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="map-container fade-in">
+        <iframe
+          src="https://maps.google.com/maps?q=Namwiwa,+Kaliro,+Uganda&output=embed&z=14"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Green Hill School location - Namwiwa, Kaliro, Uganda">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/components.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

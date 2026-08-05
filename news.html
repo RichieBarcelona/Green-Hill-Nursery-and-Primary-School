@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Latest news, events, announcements, and updates from Green View Nursery and Primary School, Bugiri.">
+  <title>News & Events | Green Hill Nursery and Primary School</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="site-nav"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>News & Events</h1>
+      <p>Stay updated with the latest from Green Hill School</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / News</div>
+    </div>
+  </section>
+
+  <!-- Announcements -->
+  <section class="section-green">
+    <div class="container" style="max-width:900px;">
+      <span class="section-badge fade-in" style="display:block;text-align:center;">Important</span>
+      <h2 class="section-title fade-in">School Announcements</h2>
+      <div id="announcementsList" style="margin-top:2rem;"></div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section-white">
+    <div class="container">
+      <span class="section-badge fade-in" style="display:block;text-align:center;">Updates</span>
+      <h2 class="section-title fade-in">Latest News</h2>
+      <div class="gallery-filters fade-in" style="margin-bottom:2rem;">
+        <button class="filter-btn news-filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn news-filter-btn" data-filter="announcement">Announcements</button>
+        <button class="filter-btn news-filter-btn" data-filter="sports">Sports</button>
+        <button class="filter-btn news-filter-btn" data-filter="holiday">Holidays</button>
+        <button class="filter-btn news-filter-btn" data-filter="academic">Academic</button>
+      </div>
+      <div class="grid-3" id="newsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Upcoming Events -->
+  <section class="section-green">
+    <div class="container">
+      <span class="section-badge fade-in" style="display:block;text-align:center;">Calendar</span>
+      <h2 class="section-title fade-in">Upcoming Events</h2>
+      <div class="grid-2" style="margin-top:2rem;">
+        <div class="card fade-in" style="border-left:4px solid var(--green-primary);">
+          <div class="news-meta"><span class="news-category">Academic</span><span class="news-date">Feb 10, 2026</span></div>
+          <h3>Parent Orientation Meeting</h3>
+          <p style="color:var(--gray-600);margin-top:0.5rem;">All parents invited for the new term orientation at the school hall, 2:00 PM.</p>
+        </div>
+        <div class="card fade-in" style="border-left:4px solid var(--green-accent);">
+          <div class="news-meta"><span class="news-category">Sports</span><span class="news-date">Mar 15, 2026</span></div>
+          <h3>Inter-House Sports Competition</h3>
+          <p style="color:var(--gray-600);margin-top:0.5rem;">Annual sports day featuring athletics, football, and team games.</p>
+        </div>
+        <div class="card fade-in" style="border-left:4px solid #E67E22;">
+          <div class="news-meta"><span class="news-category">Arts</span><span class="news-date">May 5, 2026</span></div>
+          <h3>Music, Dance & Drama Festival</h3>
+          <p style="color:var(--gray-600);margin-top:0.5rem;">Pupils showcase talents in cultural performances and creative arts.</p>
+        </div>
+        <div class="card fade-in" style="border-left:4px solid #9B59B6;">
+          <div class="news-meta"><span class="news-category">Graduation</span><span class="news-date">Nov 15, 2026</span></div>
+          <h3>P.7 Graduation Ceremony</h3>
+          <p style="color:var(--gray-600);margin-top:0.5rem;">Celebrating our Primary Seven graduates and their achievements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/components.js"></script>
+  <script src="js/news.js"></script>
+</body>
+</html>
